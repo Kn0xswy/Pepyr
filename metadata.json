@@ -1,0 +1,6 @@
+{
+  "name": "Pepyr Messenger",
+  "description": "A gorgeous bento-grid Telegram-like messenger named Pepyr. Highly interactive registration and login with passwords, unique digital IDs, administrator status, user folders, interactive Gemini AI bots, emojis, music effects, and friend search capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
